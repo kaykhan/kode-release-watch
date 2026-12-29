@@ -1,0 +1,24 @@
+{
+  "id": "examples.release-watch",
+  "title": "Release Watch",
+  "version": "1.0.0",
+  "panelApi": "1.0",
+  "apps": ["terminal", "desktop"],
+  "settings": { "owner": "segment", "repo": "segment" },
+  "source": {
+    "live": true,
+    "get": "https://api.github.com/repos/{owner}/{repo}/releases?per_page=10",
+    "items": ""
+  },
+  "list": {
+    "id": "/tag_name",
+    "title": "/tag_name",
+    "subtitle": "/published_at",
+    "detail": "/name"
+  },
+  "command": { "title": "Recent releases" },
+  "actions": [
+    { "copy": "title" },
+    { "open": "https://github.com/{owner}/{repo}/releases/tag/{id}", "label": "View release" }
+  ]
+}
