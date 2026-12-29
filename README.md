@@ -17,7 +17,16 @@ experimental `panelApi: "1.0"` with public JSON feed support. No account or buil
    There is no polling. Empty lists and anonymous rate limits are possible.
 5. Press Enter on a release in Terminal or use the row buttons in Desktop. Copy the tag
    or review a GitHub link. Tags containing `/` cannot be used as a single link segment.
-   Opening a link requires a separate decision. **Disconnect** removes the command here.
+   Opening a link requires a separate decision.
+6. With a thread open, choose **Preview draft** to review the release tag and name.
+   **Add to draft** appends the excerpt to your existing text. It does not send a message.
+   **Disconnect** removes the command here.
+
+## Updating from 1.0.0
+
+In Plugins choose **Update** and provide `kaykhan/kode-release-watch` again. Check the
+new version and commit before confirming. Both **Update** and **Roll back** turn the
+plugin off across projects. Enable and reconnect it where you want to use it.
 
 The only installed file is `plugin.json`. Use **Disable here** to stop the feed in this
 project or **Remove** to uninstall across projects. This sample has no sign-in or write access.

@@ -1,7 +1,7 @@
 {
   "id": "examples.release-watch",
   "title": "Release Watch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "panelApi": "1.0",
   "apps": ["terminal", "desktop"],
   "settings": { "owner": "segment", "repo": "segment" },
@@ -19,6 +19,7 @@
   "command": { "title": "Recent releases" },
   "actions": [
     { "copy": "title" },
-    { "open": "https://github.com/{owner}/{repo}/releases/tag/{id}", "label": "View release" }
+    { "open": "https://github.com/{owner}/{repo}/releases/tag/{id}", "label": "View release" },
+    { "draft": ["title", "detail"] }
   ]
 }
